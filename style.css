@@ -244,7 +244,7 @@ footer {
 .pubs li.featured {
   background: var(--accent-soft);
   border-left: 3px solid var(--accent);
-  padding: 10px 12px 10px calc(12px + 1.4em);
+  padding: 10px 12px;
   border-radius: 4px;
 }
 .badge-new {
