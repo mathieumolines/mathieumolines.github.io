@@ -263,28 +263,3 @@ footer {
   text-indent: 0;
   text-decoration: none;
 }
-
-/* ---------- Spotlight (latest publication) ---------- */
-.spotlight {
-  border-top: 2px solid var(--accent);
-  border-bottom: 1px solid var(--line);
-  padding: 14px 0 16px;
-  margin: 0 0 1.8em;
-}
-.spotlight p { margin: 0; }
-.spotlight-label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 8px !important;
-}
-.spotlight-title { font-size: 1.25rem; font-weight: 600; line-height: 1.35; margin-bottom: 8px !important; }
-.spotlight-title a { color: var(--fg); text-decoration: none; }
-.spotlight-title a:hover { color: var(--accent); }
-.spotlight-meta { font-size: 0.95rem; color: var(--muted); }
-.spotlight-actions { margin-top: 10px !important; font-size: 0.95rem; }
-.btn { font-weight: 600; text-decoration: none; }
-.btn::after { content: " \2192"; }
-.btn:hover { text-decoration: underline; }
